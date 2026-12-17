@@ -1,0 +1,11 @@
+casos/*/processor*/
+casos/*/constant/polyMesh/
+casos/*/[1-9]*/
+casos/*/postProcessing/
+frames/
+assets/*.wav
+*.mp4
+__pycache__/
+.pytest_cache/
+graphify-out/
+correr*.log

@@ -1,0 +1,54 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  14
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 14-a4867fc914c1
+Exec   : reconstructPar -latestTime
+Date   : Dec 16 2026
+Time   : 22:53:19
+Host   : "hal-9000"
+PID    : 67653
+I/O    : uncollated
+Case   : /home/rixuko/cola-camion/casos/cuadrada
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Time = 700s
+
+Reconstructing FV fields
+
+    Reconstructing volScalarFields
+
+        nut
+        Ccx
+        p
+        k
+        Ccy
+        omega
+        Ccz
+
+    Reconstructing volVectorFields
+
+        U
+        C
+
+    Reconstructing surfaceScalarFields
+
+        phi
+
+Reconstructing point fields
+
+    (no point fields)
+
+Collecting uniform files
+
+End
+

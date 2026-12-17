@@ -1,0 +1,73 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  14
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 14-a4867fc914c1
+Exec   : blockMesh
+Date   : Dec 16 2026
+Time   : 22:45:55
+Host   : "hal-9000"
+PID    : 67186
+I/O    : uncollated
+Case   : /home/rixuko/cola-camion/casos/cuadrada
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Reading "blockMeshDict"
+
+Creating block mesh from
+    "system/blockMeshDict"
+Creating block edges
+No non-planar block faces defined
+Creating topology blocks
+Creating topology patches
+
+Creating block mesh topology
+
+Basic statistics
+    Number of internal faces : 0
+    Number of boundary faces : 6
+    Number of defined boundary faces : 6
+    Number of undefined boundary faces : 0
+
+Checking topology
+Creating block offsets
+Creating merge list .
+
+Creating polyMesh from blockMesh
+Creating patches
+Creating cells
+Creating points with scale 1
+    Block 0 cell size :
+        i : 0.5
+        j : 0.5
+        k : 0.5
+
+Writing polyMesh
+----------------
+Mesh Information
+----------------
+  boundingBox: (-10 0 0) (24 8 10)
+  nPoints: 24633
+  nCells: 21760
+  nFaces: 68048
+  nInternalFaces: 62512
+----------------
+Patches
+----------------
+  patch 0 (start: 62512 size: 320) name: inlet
+  patch 1 (start: 62832 size: 320) name: outlet
+  patch 2 (start: 63152 size: 1360) name: simetria
+  patch 3 (start: 64512 size: 1088) name: suelo
+  patch 4 (start: 65600 size: 2448) name: lejos
+
+End
+

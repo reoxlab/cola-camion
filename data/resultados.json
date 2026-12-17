@@ -1,0 +1,57 @@
+{
+ "cuadrada": {
+  "cd_medio": 0.4979924979756098,
+  "cd_final": 0.502121548,
+  "cd_desv": 0.0035296091390227217,
+  "cl_medio": -0.2746988246097561,
+  "muestras": 41,
+  "iteraciones": 700,
+  "tiempo": 700,
+  "celdas_corte": 31870,
+  "celdas_totales": 257319,
+  "umax": 36.71253699148037,
+  "pmin": -481.26627675000003,
+  "pmax": 399.62906725,
+  "p_base_pa": -87.81544481668028,
+  "cp_base": -0.22939544768438933,
+  "celdas_base": 3062,
+  "aref_m2": 6.5,
+  "fuerza_n": 1239.1453953533728
+ },
+ "cola": {
+  "cd_medio": 0.4095046575853659,
+  "cd_final": 0.413694944,
+  "cd_desv": 0.004707344560576211,
+  "cl_medio": -0.2412308691219512,
+  "muestras": 41,
+  "iteraciones": 700,
+  "tiempo": 700,
+  "celdas_corte": 32655,
+  "celdas_totales": 267893,
+  "umax": 36.22931135986013,
+  "pmin": -465.53759525000004,
+  "pmax": 397.76794925,
+  "p_base_pa": -38.131176059346345,
+  "cp_base": -0.09960797011421085,
+  "celdas_base": 1679,
+  "aref_m2": 6.5,
+  "fuerza_n": 1018.9627612573365
+ },
+ "reduccion_cd_pct": 17.76891032494585,
+ "ahorro_fuerza_n": 220.18263409603628,
+ "condiciones": {
+  "caja_m": [
+   6.0,
+   2.6,
+   2.5
+  ],
+  "cola_m": 1.5,
+  "angulo_cola_grados": 12.0,
+  "velocidad_ms": 25.0,
+  "velocidad_kmh": 90.0,
+  "rho_kgm3": 1.225,
+  "nu_m2s": 1.5e-05,
+  "re_alto": 4333333.333333333,
+  "modelo": "simpleFoam RANS k-omega SST, medio camion con simetria, suelo movil, sin ruedas ni espejos"
+ }
+}
